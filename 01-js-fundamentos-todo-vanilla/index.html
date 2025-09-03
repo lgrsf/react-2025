@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do Vanilla</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto; max-width: 720px; margin: 32px auto; padding: 0 16px; }
+    .todo { display: flex; gap: 8px; align-items: center; margin: 8px 0; }
+    input[type="text"] { flex: 1; padding: 8px; }
+    button { padding: 8px 12px; }
+    .done { text-decoration: line-through; opacity: .7; }
+  </style>
+</head>
+<body>
+  <h1>To-Do (Vanilla JS)</h1>
+  <form id="form">
+    <input id="text" type="text" placeholder="Nueva tarea..." required />
+    <button>Agregar</button>
+  </form>
+  <div style="margin:12px 0;">
+    <button data-filter="all">Todas</button>
+    <button data-filter="active">Activas</button>
+    <button data-filter="completed">Completadas</button>
+  </div>
+  <ul id="list"></ul>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
